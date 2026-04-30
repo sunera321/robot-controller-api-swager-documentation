@@ -1,0 +1,28 @@
+# Build results
+bin/
+obj/
+
+# IDE settings
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+*.DotSettings.user
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# ASP.NET Core / local config
+appsettings.*.local.json
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
